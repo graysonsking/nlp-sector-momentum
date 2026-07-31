@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/30569211/README.md)
 # NLP Sector Momentum
 
 A sector rotation strategy that builds a cross-sectional signal from FinBERT sentiment scored on financial text, then combines it with price momentum.
